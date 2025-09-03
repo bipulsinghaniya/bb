@@ -1,1 +1,17 @@
 console.log("this is first line of my code");
+
+
+
+git add .
+git commit -m "concept of day 1"
+git remote add origin https://github.com/bipulsinghaniya/bb.git
+git branch -M main
+git push -u origin main --> upstread mand first time isss branch ko wha daal rha hu 
+
+
+
+
+git checkout master
+git branch
+
+
